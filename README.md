@@ -36,7 +36,7 @@ core_interests:
   - Distributed Vector Databases & Embeddings
 competitive_programming:
   - LeetCode: Knight Rank (Rating: 1906 | Top 4.8% Worldwide)
-  - Codeforces: Max Rating 1345 | 600+ Algorithmic Problems Solved
+  - Codeforces: Max Rating 1396(max) | 600+ Algorithmic Problems Solved
 current_focus: Persistent agentic memory systems & long-horizon task execution
 ```
 
