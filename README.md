@@ -155,6 +155,7 @@ current_focus: Persistent agentic memory systems & long-horizon task execution
 ### 🏆 Academic Honors & Achievements
 
 - 🥇 **Aditya Birla Synaptix Hackathon 2024:** Best Fresher's Team Award (Team Leader)
+- 🥇**Won HacktoberFest MLH**
 - ⚔️ **LeetCode:** **Knight Badge (Rating: 1906)** — Top **4.8%** worldwide ([Profile](https://leetcode.com/u/gitgitgit/))
 - ⚡ **Codeforces:** Max Rating **1345** with **600+** Data Structures & Algorithms problems solved ([Profile](https://codeforces.com/profile/AvYaAn))
 - 📜 **DeepLearning.AI Certifications:**
