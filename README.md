@@ -62,6 +62,23 @@ current_focus: Persistent agentic memory systems & long-horizon task execution
       <p><em>Tech: Python, LangGraph, Qdrant, SQLite, FastEmbed, AST, MCP</em></p>
     </td>
     <td width="50%" valign="top">
+      <h3 align="center">🛡️ TruvanAI</h3>
+      <p align="center">
+        <a href="https://github.com/avyaansharma/TruvanAi_AgenticMonitoringProject"><img src="https://img.shields.io/badge/Repo-TruvanAi-0284C7?style=flat-square&logo=github" alt="Repo"/></a>
+        <img src="https://img.shields.io/badge/F1%20Score-95.5%25-brightgreen?style=flat-square" alt="F1 Score"/>
+        <img src="https://img.shields.io/badge/ISO%2FIEC%2042001-Governance-6366F1?style=flat-square" alt="ISO 42001"/>
+      </p>
+      <p><strong>AWS AI Discovery, ISO/IEC 42001 Registry &amp; Agentic Observability</strong></p>
+      <ul>
+        <li><strong>Shadow AI &amp; Behavioral Discovery:</strong> Multi-channel crawler probing 12 live AWS services (Bedrock AgentCore, SageMaker, Lambda, ECS, Step Functions, IAM, CloudTrail, Route53) to distinguish Agentic vs. Non-Agentic workloads.</li>
+        <li><strong>OTel Observability &amp; Governance:</strong> Synthesizes OpenTelemetry GenAI spans, detects runtime anomalies (<code>tool_loop</code>, <code>token_spike</code>, <code>pii_leak_risk</code>), and tracks ISO/IEC 42001 &amp; EU AI Act compliance in PostgreSQL.</li>
+        <li><strong>Eval &amp; FinOps Verified:</strong> Achieved <strong>100% precision / 95.5% F1</strong> (96.9% agentic accuracy) with Gemini-powered model-fit cost optimization on ECS Fargate + React 19.</li>
+      </ul>
+      <p><em>Tech: Python, FastAPI, React 19, TypeScript, PostgreSQL, AWS (ECS, RDS, CloudFront, Terraform), OpenTelemetry, Gemini</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3 align="center">🧠 Deep-Research Agentic System</h3>
       <p align="center">
         <a href="https://github.com/avyaansharma/DeepResearch_AgenticSystem"><img src="https://img.shields.io/badge/Repo-DeepResearch__AgenticSystem-blue?style=flat-square&logo=github" alt="Repo"/></a>
@@ -75,8 +92,6 @@ current_focus: Persistent agentic memory systems & long-horizon task execution
       </ul>
       <p><em>Tech: Python, LangGraph, Crawl4AI, Gemini 2.5 Flash Lite, Tavily</em></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3 align="center">📄 Multimodal Research Paper RAG</h3>
       <p align="center">
@@ -90,6 +105,8 @@ current_focus: Persistent agentic memory systems & long-horizon task execution
       </ul>
       <p><em>Tech: Streamlit, LangGraph, FAISS, OpenCLIP, PyTorch</em></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">👗 Recommender Systems & Virtual Try-On</h3>
       <p align="center">
@@ -104,8 +121,6 @@ current_focus: Persistent agentic memory systems & long-horizon task execution
       </ul>
       <p><em>Tech: PyTorch, Stable Diffusion, CLIP, GANs, OpenCV, Python</em></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3 align="center">🎓 DeepScholar Conference Finder</h3>
       <p align="center">
@@ -118,7 +133,9 @@ current_focus: Persistent agentic memory systems & long-horizon task execution
       </ul>
       <p><em>Tech: LangGraph, Python, BeautifulSoup, Gemini, CSV Handler</em></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3 align="center">🧪 Code Refactoring (QuixBugs)</h3>
       <p align="center">
         <a href="https://github.com/avyaansharma/Code-Refactoring-QuixBugs"><img src="https://img.shields.io/badge/Repo-QuixBugs--Refactor-yellow?style=flat-square&logo=github" alt="Repo"/></a>
